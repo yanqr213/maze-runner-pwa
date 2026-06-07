@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Maze Runner icon">
+  <rect width="512" height="512" rx="96" fill="#16213e"/>
+  <path d="M96 112h320v64H160v80h224v64H160v80h256" fill="none" stroke="#f7f4ea" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="120" cy="112" r="36" fill="#ffcd3c"/>
+  <circle cx="416" cy="400" r="36" fill="#4ade80"/>
+</svg>

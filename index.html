@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#16213e">
+    <meta name="description" content="A zero-build offline maze runner PWA.">
+    <title>Maze Runner PWA</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app-shell" aria-label="Maze Runner PWA game">
+      <section class="game-stage" aria-label="Maze board">
+        <div class="topbar">
+          <h1>Maze Runner</h1>
+          <div class="actions">
+            <label class="select-label">
+              <span>Difficulty</span>
+              <select data-difficulty aria-label="Difficulty">
+                <option value="easy">Easy</option>
+                <option value="normal" selected>Normal</option>
+                <option value="hard">Hard</option>
+              </select>
+            </label>
+            <button type="button" data-new>New</button>
+          </div>
+        </div>
+
+        <div class="stats" aria-live="polite">
+          <div>
+            <span>Time</span>
+            <strong data-time>00:00</strong>
+          </div>
+          <div>
+            <span>Steps</span>
+            <strong data-steps>0</strong>
+          </div>
+          <div>
+            <span>Best</span>
+            <strong data-best>No record</strong>
+          </div>
+          <div>
+            <span>Seed</span>
+            <strong data-seed>0</strong>
+          </div>
+        </div>
+
+        <div class="board-wrap">
+          <div class="board" data-board role="img" aria-label="Maze, runner starts at the top left and exit is at the bottom right"></div>
+        </div>
+
+        <div class="mobile-controls" aria-label="Touch controls">
+          <button type="button" data-move="up" aria-label="Move up">↑</button>
+          <button type="button" data-move="left" aria-label="Move left">←</button>
+          <button type="button" data-move="down" aria-label="Move down">↓</button>
+          <button type="button" data-move="right" aria-label="Move right">→</button>
+        </div>
+      </section>
+
+      <aside class="side-panel" aria-label="Game status">
+        <p class="status" data-status>Find the exit</p>
+        <div class="save-row">
+          <button type="button" data-save>Save</button>
+          <button type="button" data-resume>Resume</button>
+        </div>
+        <div class="legend" aria-label="Legend">
+          <span><i class="runner"></i>Runner</span>
+          <span><i class="exit"></i>Exit</span>
+          <span><i class="wall-mark"></i>Wall</span>
+        </div>
+      </aside>
+    </main>
+
+    <script src="./game.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

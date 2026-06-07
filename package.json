@@ -1,0 +1,20 @@
+{
+  "name": "maze-runner-pwa",
+  "version": "1.0.0",
+  "description": "A zero-build offline maze runner PWA.",
+  "type": "commonjs",
+  "private": false,
+  "scripts": {
+    "test": "node tests/smoke.test.js",
+    "serve": "node scripts/server.js"
+  },
+  "keywords": [
+    "maze",
+    "game",
+    "pwa",
+    "offline",
+    "zero-build"
+  ],
+  "author": "",
+  "license": "MIT"
+}
